@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "team": "Bay",
+      "raw_score": 8
+    },
+    {
+      "team": "Coral",
+      "raw_score": 9
+    }
+  ],
+  [
+    {
+      "team": "Coral",
+      "adjusted": 3
+    },
+    {
+      "team": "Bay",
+      "adjusted": 5
+    }
+  ]
+]

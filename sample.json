@@ -1,0 +1,32 @@
+[
+  {
+    "id": "A",
+    "team": "Coral",
+    "place": 2
+  },
+  {
+    "id": "B",
+    "team": "Coral",
+    "place": 6
+  },
+  {
+    "id": "C",
+    "team": "Coral",
+    "place": 1
+  },
+  {
+    "id": "D",
+    "team": "Bay",
+    "place": 3
+  },
+  {
+    "id": "E",
+    "team": "Bay",
+    "place": 2
+  },
+  {
+    "id": "F",
+    "team": "Bay",
+    "place": 3
+  }
+]
