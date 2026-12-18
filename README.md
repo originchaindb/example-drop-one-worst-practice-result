@@ -1,6 +1,6 @@
 # Drop one worst practice result
 
-**Sailing regattas** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3706) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#drop-one-worst-practice-result)
+**Sailing regattas** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3706)
 
 **What if one bad race can be discarded?** Our practice regatta awards fewer points for better finishes. Each team gets to drop its worst place once, so the overall order might change.
 
